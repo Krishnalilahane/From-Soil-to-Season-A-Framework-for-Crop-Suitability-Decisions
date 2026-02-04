@@ -1,0 +1,47 @@
+{
+  "score_cv_acc": 1.0,
+  "n_estimators": 70,
+  "max_depth": 39,
+  "selected_features": [
+    "p",
+    "k",
+    "temperature",
+    "humidity",
+    "rainfall",
+    "yield_z",
+    "temp_range"
+  ],
+  "feature_mask": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+  ],
+  "classes": [
+    "Soyabeans",
+    "apple",
+    "banana",
+    "beans",
+    "coffee",
+    "cotton",
+    "cowpeas",
+    "grapes",
+    "groundnuts",
+    "maize",
+    "mango",
+    "orange",
+    "peas",
+    "rice",
+    "watermelon"
+  ]
+}
